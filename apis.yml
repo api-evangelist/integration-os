@@ -44,7 +44,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 position: Producing
 access: 3rd-Party
@@ -1458,6 +1458,14 @@ common:
   url: https://github.com/withoneai
 - type: Contact
   url: mailto:hello@withone.ai
+- type: UsageTerms
+  url: terms/integration-os-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/integration-os-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/integration-os-eligibility.yml
+- type: DataLicense
+  url: data-license/integration-os-data-license.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
